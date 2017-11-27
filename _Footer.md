@@ -1,5 +1,2 @@
-Powered by Github Wiki
+Copyright © 2017 [faymek](faymek.github.io). All rights reserved. 
 
-Copyright © 2017 Faymek. All rights reserved. 
-
-[faymek](faymek.github.io)
